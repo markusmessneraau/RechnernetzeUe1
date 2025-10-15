@@ -5,7 +5,7 @@ import java.nio.file.*;
 import java.util.zip.*;
 
 
-
+//mit chatGPT 5 gelöst
 public class Ex2 {
 
 
@@ -56,7 +56,7 @@ public class Ex2 {
             String line;
             while ((line = br.readLine()) != null) {
                 bw.write(line);
-                bw.write("\r\n"); // CRLF erzwingen
+                bw.write("\r\n"); //  zeilenumbruch
             }
 
             bw.flush();          // alles raus

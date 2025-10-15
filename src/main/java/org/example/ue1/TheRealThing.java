@@ -3,7 +3,9 @@ package org.example.ue1;
 import java.io.*;
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Random;
+
+
+//mit chatGPT 5 gelöst
 
 public class TheRealThing extends Thread {
     private static float result = 0f;              // globales Ergebnis
@@ -81,10 +83,10 @@ public class TheRealThing extends Thread {
                 th.start();
             }
 
-            // 3 Auf alle Threads warten
+            // Auf alle Threads warten
             for (Thread th : threads) th.join();
 
-            // 4 Ergebnis ausgeben
+            // Ergebnis ausgeben
             System.out.println("Array-Länge : " + n);
             System.out.println("Threads     : " + threads.size());
             System.out.println("Ergebnis    : " + result);

@@ -2,6 +2,8 @@ package org.example.ue1;
 
 import java.util.Arrays;
 
+//mit chatGPT 5 gelöst
+
 public class IntegerList {
     protected int[] data;
     protected int size;

@@ -4,6 +4,8 @@ import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
 import java.nio.charset.StandardCharsets;
 
+
+//mit chatGPT 5 gelöst
 public class Ex3 {
 
     // Feldgrößen

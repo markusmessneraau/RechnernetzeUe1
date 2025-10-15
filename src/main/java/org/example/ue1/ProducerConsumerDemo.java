@@ -4,6 +4,8 @@ import java.util.Random;
 import java.util.Stack;
 import java.util.concurrent.atomic.AtomicBoolean;
 
+
+//mit chatGPT 5 gelöst
 public class ProducerConsumerDemo {
     public static void main(String[] args) throws InterruptedException {
         Stack<Integer> sharedStack = new Stack<>();
