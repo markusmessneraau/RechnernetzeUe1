@@ -6,7 +6,7 @@ import java.nio.charset.StandardCharsets;
 
 public class Ex3 {
 
-    // Feldgrößen (für Lesbarkeit)
+    // Feldgrößen
     private static final int HEADER_BYTES   = 2; // 16 Bit
     private static final int SEQ_BYTES      = 2; // 16 Bit
     private static final int LENGTH_BYTES   = 4; // 32 Bit

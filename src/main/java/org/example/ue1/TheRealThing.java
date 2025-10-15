@@ -25,7 +25,7 @@ public class TheRealThing extends Thread {
 
     /**
      * Performs "eine komplizierte Berechnung" on array and
-     * returns the result. (Hier: einfache Beispiel-Funktion)
+     * returns the result.
      */
     public float eine_komplizierte_Berechnung(float[] array) {
         float acc = 0f;
@@ -64,12 +64,12 @@ public class TheRealThing extends Thread {
         int numThreads = 12;
 
         try {
-            // 1 Array einmal laden
+            //  Array einmal laden
             sharedArray = readArray(pathToFile);
             int n = sharedArray.length;
 
-            // 2 Arbeit auf Threads aufteilen (halb-offene Intervalle [start, end))
-            int chunk = (n + numThreads - 1) / numThreads; // ceil(n / numThreads)
+            //  Arbeit auf Threads aufteilen (offene Intervalle [start, end))
+            int chunk = (n + numThreads - 1) / numThreads; //(n / numThreads)
             List<Thread> threads = new ArrayList<>();
 
             for (int t = 0; t < numThreads; t++) {

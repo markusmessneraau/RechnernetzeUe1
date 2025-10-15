@@ -61,7 +61,7 @@ public class Ex2 {
 
             bw.flush();          // alles raus
             zos.closeEntry();    // ZIP-Eintrag sauber beenden
-            zos.finish();        // ZIP finalisieren (optional, close macht's auch)
+            zos.finish();        // ZIP finalisieren
 
             System.out.println("OK: " + inPath + " → (" + entryName + " in) " + outZip);
 
